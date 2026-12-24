@@ -583,7 +583,7 @@ export const FREE_CERT_POLICY = [
 
 export const PAID_CERTS = [
   { name: "Course Completion Certificate", req: "Complete course + final examination", fee: 150 },
-  { name: "Certificate of Achievement", req: "Pass achievement assessment", fee: 250 },
+  { name: "Certificate of Achievement", req: "Pass achievement assessment", fee: 150 },
   { name: "Skill Proficiency Certificate", req: "Practical skill examination", fee: 150 },
   { name: "Project Completion Certificate", req: "Submit and pass project evaluation", fee: 150 },
   { name: "Certificate of Competency", req: "Pass comprehensive competency test", fee: 150 },
